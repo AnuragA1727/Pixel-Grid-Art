@@ -1,6 +1,6 @@
 # Pixel-Grid-Art
 
-A simple and interactive Pixel Art Grid built using HTML, CSS, and JavaScript.
+A simple and interactive Pixel Grid Art built using HTML, CSS, and JavaScript.
 Users can generate a customizable grid and create pixel art by clicking or dragging across the cells.
 
 🔧 Features
