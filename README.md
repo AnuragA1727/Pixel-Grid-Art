@@ -14,3 +14,6 @@ Users can generate a customizable grid and create pixel art by clicking or dragg
 	•	Creating elements dynamically with JavaScript
 	•	Improving code structure and logic
 	•	Building interactive UI elements
+
+🔗 **Live Deployed App (Netlify):**  
+https://pixel-grid-art.netlify.app/
